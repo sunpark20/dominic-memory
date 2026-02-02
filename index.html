@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominic O'Brien - 기억력의 대가</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f6f7;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+
+        section:hover {
+            transform: translateY(-2px);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            margin-top: 25px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background-color: #e8f4fc;
+            padding: 2px 5px;
+            border-radius: 4px;
+            color: #2980b9;
+            font-weight: 600;
+        }
+
+        .book-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .book-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .container { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dominic O'Brien</h1>
+        <p>전설적인 기억력 대가 & 8회 세계 챔피언</p>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2>👨‍🏫 인물 소개</h2>
+            <p>
+                도미니크 오브라이언(Dominic O'Brien)은 영국의 전설적인 기억력 대가이자 저술가입니다. 
+                선천적인 난독증과 주의력 결핍을 극복하고, 후천적인 훈련을 통해 인간 기억력의 한계를 넓힌 인물로 유명합니다.
+                그는 <strong>"기억력은 타고나는 것이 아니라 훈련되는 기술"</strong>임을 증명한 산 증인입니다.
+            </p>
+        </section>
+
+        <section>
+            <h2>🏆 주요 업적</h2>
+            <ul>
+                <li><strong>세계 기억력 챔피언십 8회 우승:</strong> 기억력 스포츠 분야의 독보적인 위상</li>
+                <li><strong>기네스 세계 기록 (2002):</strong> 무작위로 섞인 <span class="highlight">54벌의 카드(2,808장)</span>를 단 한 번씩만 보고 순서대로 완벽 암기 (오류 단 8개)</li>
+                <li><strong>Brain of the Year (1994):</strong> 지적 능력을 인정받아 수상</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🧠 핵심 기억술 (Mnemonic Techniques)</h2>
+            
+            <h3>1. 도미니크 시스템 (The Dominic System)</h3>
+            <p>숫자를 '사람(Person)'과 '행동(Action)'으로 변환하여 기억하는 방법입니다.</p>
+            <ul>
+                <li><strong>원리:</strong> 두 자리 숫자(00~99)를 특정 인물의 이니셜로 치환 (예: 15 → AE → Albert Einstein)</li>
+                <li><strong>효과:</strong> 추상적인 숫자를 구체적이고 감각적인 이미지로 바꾸어 뇌가 쉽게 저장</li>
+            </ul>
+
+            <h3>2. 여정 기억법 (Journey Method)</h3>
+            <p>'기억의 궁전(Memory Palace)'으로도 불리며, 익숙한 장소(집, 출근길 등)의 경로에 기억해야 할 이미지를 순서대로 배치하는 가장 강력한 도구입니다.</p>
+
+            <h3>3. 5단계 복습법 (Rule of Five)</h3>
+            <p>장기 기억으로 넘기기 위한 최적의 복습 주기입니다.</p>
+            <ul>
+                <li>즉시 → 24시간 후 → 1주일 후 → 1달 후 → 3달 후</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>📚 주요 저서</h2>
+            <div class="book-list">
+                <div class="book-item">How to Develop a Perfect Memory</div>
+                <div class="book-item">You Can Have an Amazing Memory</div>
+                <div class="book-item">Quantum Memory Power</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Created with Gemini CLI based on user notes.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
